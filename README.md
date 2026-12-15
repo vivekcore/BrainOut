@@ -6,7 +6,7 @@ Full-stack content management app with a rich text editor. Save links from YouTu
 
 ![Dashboard](frontend/src/assets/dashboard.png)
 ![Text Editor](frontend/src/assets/texteditor.png)
-![Notes List](frontend/src/assets/landing-page.png)
+![Notes List](frontend/src/assets/landingpage.png)
 
 ## Tech Stack
 
