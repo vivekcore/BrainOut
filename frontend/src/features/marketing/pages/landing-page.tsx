@@ -60,7 +60,6 @@ export default function LandingPage() {
       <header className="landing-editorial-header">
         <div className="landing-container flex items-center justify-between">
           <a
-            href="#main-content"
             className="landing-brand-link"
             aria-label="Stashly home"
           >
